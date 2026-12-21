@@ -2,7 +2,7 @@
 
 > Windowside is a free iPhone app from Frusoft that combines a flight logbook on a 3D globe, a live flight tracker and a window-seat guide that shows what you will see out your window.
 
-Windowside is for iPhone only (iOS 18 or later) and is entirely free: no paid tier and no account. It uses free, public flight data. The app can share a link to a flight being followed. The site is available in English and Spanish and has guides on which side of the plane to sit on, which side the sun is on, and how to find every flight you have taken.
+Windowside is for iPhone only (iOS 18 or later) and is entirely free: no paid tier and no account. It uses free, public flight data. The app can share a link to a flight being followed. The site is available in English and Spanish and has guides on which side of the plane to sit on, which side the sun is on, how to find every flight you have taken, and how to identify the plane flying overhead.
 
 ## Main pages
 - [Windowside: Flight Tracker, Log & Window Seat Guide](https://windowside.frusoft.dev/): Free flight log, live flight tracker and window-seat guide for iPhone. Log every flight on a 3D globe, follow flights live, see what's out your window.
@@ -10,6 +10,7 @@ Windowside is for iPhone only (iOS 18 or later) and is entirely free: no paid ti
 ## Guides
 - [Flight guides](https://windowside.frusoft.dev/guides/): Practical guides for flying: which side of the plane to sit on, where the sun is, and what you can see from the window.
 - [How many flights have I taken? Find every one](https://windowside.frusoft.dev/guides/how-many-flights-have-i-taken/): No single place keeps your full flight history. How to rebuild it from email, your calendar, photos, airline accounts and flight apps, then count it right.
+- [What plane is flying overhead? How to identify it](https://windowside.frusoft.dev/guides/what-plane-is-flying-overhead/): Heard a jet or saw a contrail and want to know what it is? How to match it on a live flight map by direction and angle, and why some planes don't show up.
 - [Which side of the plane is the sun on?](https://windowside.frusoft.dev/guides/which-side-of-the-plane-is-the-sun/): Avoid sun glare on a flight, or catch the sunrise: how to work out whether the sun is on the left or right of your plane from heading, time of day and season.
 - [Which side of the plane to sit on: left or right?](https://windowside.frusoft.dev/guides/which-side-of-the-plane-to-sit-on/): Left or right window seat? How to tell which side has the view on your route before you book: seat letters, past flight tracks, heading and the landing runway.
 
@@ -19,3 +20,4 @@ Windowside is for iPhone only (iOS 18 or later) and is entirely free: no paid ti
 - [¿Cuántos vuelos hice? Cómo encontrarlos todos](https://windowside.frusoft.dev/es/guides/cuantos-vuelos-hice/): Ningún lugar guarda tu historial completo de vuelos. Cómo armarlo con tus mails, el calendario, las fotos, tus cuentas de millas y apps de vuelos, y contarlo.
 - [¿De qué lado del avión está el sol?](https://windowside.frusoft.dev/es/guides/de-que-lado-del-avion-esta-el-sol/): Evitá el sol de frente en un vuelo o agarrá el amanecer: cómo saber si el sol queda a la izquierda o a la derecha del avión según rumbo, hora y estación.
 - [De qué lado del avión sentarse: izquierda o derecha](https://windowside.frusoft.dev/es/guides/de-que-lado-del-avion-sentarse-para-ver-mejor/): ¿Ventanilla izquierda o derecha? Cómo saber de qué lado está la vista en tu ruta antes de reservar: letras de asiento, trayectorias y pista de aterrizaje.
+- [¿Qué avión está pasando por arriba? Cómo saberlo](https://windowside.frusoft.dev/es/guides/que-avion-esta-pasando/): ¿Viste una estela o escuchaste un avión y querés saber cuál es? Cómo encontrarlo en un mapa de vuelos en vivo por dirección y altura, y por qué a veces falta.
