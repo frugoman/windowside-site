@@ -107,7 +107,7 @@ const MAPKIT_TOKEN = "__MAPKIT_TOKEN__";
     noPos: "El avión no estaba en el aire cuando se compartió. Míralo en vivo en ADSB.lol.",
     credit: 'Posición de receptores comunitarios de <a href="https://adsb.lol" rel="noopener">ADSB.lol</a> (ODbL). Ruta de <a href="https://www.adsbdb.com" rel="noopener">adsbdb.com</a>. Mapa de Apple.',
     noMap: "El mapa no está disponible ahora mismo.", min: "min", h: "h",
-    get: 'Seguido con <a href="../">Windowside</a>, una bitácora de vuelos gratis para iPhone.'
+    get: 'Seguido con <a href="../">Windowside</a>, una bitácora de vuelos.'
   } : {
     doc: "Follow a flight · Windowside",
     landsIn: d => "Lands in about " + d, landed: "Should have landed by now",
@@ -116,7 +116,7 @@ const MAPKIT_TOKEN = "__MAPKIT_TOKEN__";
     noPos: "The plane wasn’t in the air when this was shared. See it live on ADSB.lol.",
     credit: 'Position from <a href="https://adsb.lol" rel="noopener">ADSB.lol</a> community receivers (ODbL). Route from <a href="https://www.adsbdb.com" rel="noopener">adsbdb.com</a>. Map by Apple.',
     noMap: "The map isn’t available right now.", min: "min", h: "h",
-    get: 'Tracked with <a href="../">Windowside</a>, a free flight logbook for iPhone.'
+    get: 'Tracked with <a href="../">Windowside</a>, a flight logbook.'
   };
   document.documentElement.lang = locale;
   document.querySelectorAll("[data-t]").forEach(el => { const v = T[el.dataset.t]; if (v) el.textContent = v; });
